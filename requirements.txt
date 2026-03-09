@@ -1,0 +1,6 @@
+deepeval
+openai
+anthropic
+sentence-transformers
+scikit-learn
+python-dotenv
